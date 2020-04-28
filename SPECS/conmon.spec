@@ -56,24 +56,25 @@ BuildRequires: systemd-devel
 %{_bindir}/%{name}
 
 %changelog
-* Thu Dec 12 2019 Jindrich Novy <jnovy@redhat.com> - 2:2.0.6-1
+* Wed Dec 11 2019 Jindrich Novy <jnovy@redhat.com> - 2:2.0.6-1
 - update to 2.0.6
-- Related: RHELPLAN-25138
+- Related: RHELPLAN-25139
 
 * Tue Dec 10 2019 Jindrich Novy <jnovy@redhat.com> - 2:2.0.5-1
 - update to 2.0.5
-- Related: RHELPLAN-25138
+- Related: RHELPLAN-25139
 
-* Tue Dec 10 2019 Jindrich Novy <jnovy@redhat.com> - 2:2.0.4-1
+* Mon Dec 09 2019 Jindrich Novy <jnovy@redhat.com> - 2:2.0.4-1
 - update to 2.0.4 bugfix release
-- Related: RHELPLAN-25138
+- Related: RHELPLAN-25139
 
 * Mon Nov 25 2019 Jindrich Novy <jnovy@redhat.com> - 2:2.0.3-2.giteb5fa88
 - BR: systemd-devel
-- Related: RHELPLAN-25138
+- Related: RHELPLAN-25139
 
 * Wed Nov 20 2019 Jindrich Novy <jnovy@redhat.com> - 2:2.0.3-1.giteb5fa88
 - update to 2.0.3
+- Related: RHELPLAN-25139
 
 * Wed Sep 25 2019 Lokesh Mandvekar <lsm5@fedoraproject.org> - 2:2.0.2-0.1.dev.git422ce21
 - build latest upstream master

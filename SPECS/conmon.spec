@@ -18,7 +18,7 @@
 
 Name: %{repo}
 Epoch: 2
-Version: 2.0.16
+Version: 2.0.18
 Release: 1%{?dist}
 Summary: OCI container runtime monitor
 License: ASL 2.0
@@ -50,6 +50,14 @@ BuildRequires: systemd-devel
 %{_bindir}/%{name}
 
 %changelog
+* Tue Jun 16 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.0.18-1
+- update to https://github.com/containers/conmon/releases/tag/v2.0.18
+- Related: #1821193
+
+* Tue May 26 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.0.17-1
+- update to https://github.com/containers/conmon/releases/tag/v2.0.17
+- Related: #1821193
+
 * Wed May 13 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.0.16-1
 - update to https://github.com/containers/conmon/releases/tag/v2.0.16
 - Related: #1821193

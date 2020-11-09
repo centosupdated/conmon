@@ -18,8 +18,8 @@
 
 Name: %{repo}
 Epoch: 2
-Version: 2.0.20
-Release: 2%{?dist}
+Version: 2.0.21
+Release: 1%{?dist}
 Summary: OCI container runtime monitor
 License: ASL 2.0
 URL: %{git0}
@@ -51,6 +51,10 @@ export CFLAGS="%{optflags} -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFF
 %{_bindir}/%{name}
 
 %changelog
+* Thu Oct 22 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.0.21-1
+- synchronize with stream-container-tools-rhel8-rhel-8.4.0
+- Related: #1888571
+
 * Tue Aug 11 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.0.20-2
 - use proper CFLAGS
 - Related: #1821193

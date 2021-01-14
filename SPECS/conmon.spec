@@ -53,29 +53,29 @@ export LDFLAGS="-pie -Wl,-z,relro -Wl,-z,now"
 %changelog
 * Mon Jan 04 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.22-3
 - exclude i686 as golang is not suppoerted there
-- Related: #1888571
+- Related: #1883490
 
 * Sat Dec 26 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.0.22-2
 - add BR: golang, go-md2man
 - add man pages
-- Related: #1888571
+- Related: #1883490
 
 * Mon Dec 21 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.0.22-1
 - update to https://github.com/containers/conmon/releases/tag/v2.0.22
-- Related: #1888571
+- Related: #1883490
 
 * Tue Dec 08 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.0.21-3
 - simplify spec
-- Related: #1888571
+- Related: #1883490
 
 * Mon Nov 09 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.0.21-2
 - be sure to harden the linked binary
 - compile with debuginfo enabled
-- Related: #1888571
+- Related: #1883490
 
-* Thu Oct 22 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.0.21-1
-- synchronize with stream-container-tools-rhel8-rhel-8.4.0
-- Related: #1888571
+* Wed Oct 21 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.0.21-1
+- synchronize with stream-container-tools-rhel8
+- Related: #1883490
 
 * Tue Aug 11 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.0.20-2
 - use proper CFLAGS

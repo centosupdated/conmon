@@ -9,8 +9,8 @@
 
 Name: conmon
 Epoch: 2
-Version: 2.0.22
-Release: 3%{?dist}
+Version: 2.0.25
+Release: 1%{?dist}
 Summary: OCI container runtime monitor
 License: ASL 2.0
 URL: %{git0}
@@ -51,6 +51,14 @@ export LDFLAGS="-pie -Wl,-z,relro -Wl,-z,now"
 %{_mandir}/man8/*
 
 %changelog
+* Thu Jan 21 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.25-1
+- update to https://github.com/containers/conmon/releases/tag/v2.0.25
+- Related: #1883490
+
+* Fri Jan 15 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.24-1
+- update to https://github.com/containers/conmon/releases/tag/v2.0.24
+- Related: #1883490
+
 * Mon Jan 04 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.22-3
 - exclude i686 as golang is not suppoerted there
 - Related: #1883490

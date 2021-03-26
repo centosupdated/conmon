@@ -9,7 +9,7 @@
 
 Name: conmon
 Epoch: 2
-Version: 2.0.25
+Version: 2.0.27
 Release: 1%{?dist}
 Summary: OCI container runtime monitor
 License: ASL 2.0
@@ -51,6 +51,14 @@ export LDFLAGS="-pie -Wl,-z,relro -Wl,-z,now"
 %{_mandir}/man8/*
 
 %changelog
+* Tue Mar 09 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.27-1
+- update to https://github.com/containers/conmon/releases/tag/v2.0.27
+- Related: #1934415
+
+* Thu Feb 04 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.26-1
+- update to https://github.com/containers/conmon/releases/tag/v2.0.26
+- Related: #1883490
+
 * Thu Jan 21 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.25-1
 - update to https://github.com/containers/conmon/releases/tag/v2.0.25
 - Related: #1883490

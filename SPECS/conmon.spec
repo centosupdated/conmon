@@ -10,11 +10,14 @@
 Name: conmon
 Epoch: 2
 Version: 2.0.26
-Release: 1%{?dist}
+Release: 3%{?dist}
 Summary: OCI container runtime monitor
 License: ASL 2.0
 URL: %{git0}
 Source0: %{git0}/archive/v%{version}.tar.gz
+# related bug: https://bugzilla.redhat.com/show_bug.cgi?id=1961682
+# patch:       https://github.com/containers/conmon/pull/257.patch
+Patch0: conmon-1961682.patch
 # https://fedoraproject.org/wiki/PackagingDrafts/Go#Go_Language_Architectures
 #ExclusiveArch: %%{go_arches}
 # still use arch exclude as the macro above still refers %%{ix86} in RHEL8.4:
@@ -51,6 +54,27 @@ export LDFLAGS="-pie -Wl,-z,relro -Wl,-z,now"
 %{_mandir}/man8/*
 
 %changelog
+* Tue May 18 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.26-3
+- fix "Permission on /dev/null are changing from 666 to 777 after running podman as root [rhel-8.4.0.z]"
+- Resolves: #1961682
+
+* Thu May 13 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.26-2
+- revert back to the state of 3.0-8.4.0
+- Related: #1954702
+
+* Mon May 10 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.27-3
+- upload new source tarball
+- Related: #1954702
+
+* Mon May 10 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.27-2
+- switch to master branch to fix /dev/null ownership issues
+  (https://github.com/containers/conmon/commit/372fa19211cfeabdb2bad52a4ab8a4d1b0b0063c)
+- Related: #1954702
+
+* Thu Apr 29 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.27-1
+- update to https://github.com/containers/conmon/releases/tag/v2.0.27
+- Related: #1954702
+
 * Thu Feb 04 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.26-1
 - update to https://github.com/containers/conmon/releases/tag/v2.0.26
 - Related: #1883490

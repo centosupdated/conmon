@@ -62,30 +62,37 @@ export LDFLAGS="-pie -Wl,-z,relro -Wl,-z,now"
 %{_mandir}/man8/*
 
 %changelog
-* Thu Jul 01 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.29-1
+* Thu Jun 03 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.29-1
 - update to https://github.com/containers/conmon/releases/tag/v2.0.29
-- Related: #1954702
+- Related: #1934415
 
-* Tue May 18 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.26-3
-- fix "Permission on /dev/null are changing from 666 to 777 after running podman as root [rhel-8.4.0.z]"
-- Resolves: #1961682
+* Thu Jun 03 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.27-6
+- update to the latest content of https://github.com/containers/conmon/tree/master
+  (https://github.com/containers/conmon/commit/75e067e)
+- Related: #1934415
 
-* Thu May 13 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.26-2
-- revert back to the state of 3.0-8.4.0
-- Related: #1954702
+* Wed Jun 02 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.27-5
+- update to the latest content of https://github.com/containers/conmon/tree/master
+  (https://github.com/containers/conmon/commit/b033cb5)
+- Related: #1934415
+
+* Mon May 17 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.27-4
+- update to the latest content of https://github.com/containers/conmon/tree/master
+  (https://github.com/containers/conmon/commit/3161452)
+- Related: #1934415
 
 * Mon May 10 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.27-3
 - upload new source tarball
-- Related: #1954702
+- Related: #1934415
 
 * Mon May 10 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.27-2
 - switch to master branch to fix /dev/null ownership issues
   (https://github.com/containers/conmon/commit/372fa19211cfeabdb2bad52a4ab8a4d1b0b0063c)
-- Related: #1954702
+- Related: #1934415
 
-* Thu Apr 29 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.27-1
+* Tue Mar 09 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.27-1
 - update to https://github.com/containers/conmon/releases/tag/v2.0.27
-- Related: #1954702
+- Related: #1934415
 
 * Thu Feb 04 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.26-1
 - update to https://github.com/containers/conmon/releases/tag/v2.0.26

@@ -6,13 +6,13 @@
 # https://github.com/containers/conmon
 %global import_path github.com/containers/%{name}
 %global git0 https://%{import_path}
-%global commit0 2bc95ee697e87d5f7b77063cf83fc32739addafe
+%global commit0 bd1459a3ffbb13eb552cc9af213e1f56f31ba2ee
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 Name: conmon
 Epoch: 3
-Version: 2.1.2
-Release: 2%{?dist}
+Version: 2.1.4
+Release: 1%{?dist}
 Summary: OCI container runtime monitor
 License: ASL 2.0
 URL: %{git0}
@@ -62,6 +62,10 @@ export LDFLAGS="-pie -Wl,-z,relro -Wl,-z,now"
 %{_mandir}/man8/*
 
 %changelog
+* Tue Aug 30 2022 Jindrich Novy <jnovy@redhat.com> - 3:2.1.4-1
+- update to https://github.com/containers/conmon/releases/tag/v2.1.4
+- Related: #2061390
+
 * Fri Aug 26 2022 Jindrich Novy <jnovy@redhat.com> - 3:2.1.2-2
 - revert conmon to 2.1.2
 - Related: #2061390

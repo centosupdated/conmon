@@ -6,12 +6,12 @@
 # https://github.com/containers/conmon
 %global import_path github.com/containers/%{name}
 %global git0 https://%{import_path}
-%global commit0 bdb4f6e56cd193d40b75ffc9725d4b74a18cb33c
+%global commit0 ab52a597278b20173440140cd810dc9fa8785c93
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 Name: conmon
 Epoch: 2
-Version: 2.1.0
+Version: 2.1.3
 Release: 1%{?dist}
 Summary: OCI container runtime monitor
 License: ASL 2.0
@@ -30,8 +30,8 @@ BuildRequires: gcc
 BuildRequires: git
 BuildRequires: glib2-devel
 BuildRequires: systemd-devel
-BuildRequires: golang >= 1.12.12-4
-BuildRequires: go-md2man
+BuildRequires: golang >= 1.17.7
+BuildRequires: /usr/bin/go-md2man
 BuildRequires: libseccomp-devel
 
 %description
@@ -62,6 +62,27 @@ export LDFLAGS="-pie -Wl,-z,relro -Wl,-z,now"
 %{_mandir}/man8/*
 
 %changelog
+* Wed Jul 27 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.1.3-1
+- update to https://github.com/containers/conmon/releases/tag/v2.1.3
+- Related: #2061390
+
+* Mon Jun 27 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.1.2-2
+- update to latest content of https://github.com/containers/conmon/releases/tag/2.1.2
+  (https://github.com/containers/conmon/commit/2bc95ee697e87d5f7b77063cf83fc32739addafe)
+- Related: #2061390
+
+* Wed Jun 15 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.1.2-1
+- update to https://github.com/containers/conmon/releases/tag/v2.1.2
+- Related: #2061390
+
+* Mon Jun 06 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.1.0-3
+- fix CVE-2022-1708 - thanks to Peter Hunt
+- Related: #2061390
+
+* Fri Apr 08 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.1.0-2
+- bump golang BR to 1.17.7
+- Related: #2061390
+
 * Tue Jan 25 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.1.0-1
 - update to https://github.com/containers/conmon/releases/tag/v2.1.0
 - Related: #2001445

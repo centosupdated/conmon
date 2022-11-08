@@ -6,12 +6,12 @@
 # https://github.com/containers/conmon
 %global import_path github.com/containers/%{name}
 %global git0 https://%{import_path}
-%global commit0 ab52a597278b20173440140cd810dc9fa8785c93
+%global commit0 bd1459a3ffbb13eb552cc9af213e1f56f31ba2ee
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 Name: conmon
-Epoch: 2
-Version: 2.1.3
+Epoch: 3
+Version: 2.1.4
 Release: 1%{?dist}
 Summary: OCI container runtime monitor
 License: ASL 2.0
@@ -62,11 +62,19 @@ export LDFLAGS="-pie -Wl,-z,relro -Wl,-z,now"
 %{_mandir}/man8/*
 
 %changelog
-* Thu Jul 28 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.1.3-1
+* Tue Aug 30 2022 Jindrich Novy <jnovy@redhat.com> - 3:2.1.4-1
+- update to https://github.com/containers/conmon/releases/tag/v2.1.4
+- Related: #2061390
+
+* Fri Aug 26 2022 Jindrich Novy <jnovy@redhat.com> - 3:2.1.2-2
+- revert conmon to 2.1.2
+- Related: #2061390
+
+* Tue Jul 26 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.1.3-1
 - update to https://github.com/containers/conmon/releases/tag/v2.1.3
 - Related: #2061390
 
-* Tue Jun 28 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.1.2-2
+* Thu Jun 16 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.1.2-2
 - update to latest content of https://github.com/containers/conmon/releases/tag/2.1.2
   (https://github.com/containers/conmon/commit/2bc95ee697e87d5f7b77063cf83fc32739addafe)
 - Related: #2061390
@@ -75,16 +83,32 @@ export LDFLAGS="-pie -Wl,-z,relro -Wl,-z,now"
 - update to https://github.com/containers/conmon/releases/tag/v2.1.2
 - Related: #2061390
 
-* Mon Jun 06 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.1.1-1
+* Mon Jun 06 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.1.1-2
 - fix CVE-2022-1708 - thanks to Peter Hunt
 - Related: #2061390
 
-* Wed Apr 20 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.1.0-2
+* Tue May 24 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.1.1-1
+- update to https://github.com/containers/conmon/releases/tag/v2.1.1
+- Related: #2061390
+
+* Wed May 11 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.1.0-3
+- BuildRequires: /usr/bin/go-md2man
+- Related: #2061390
+
+* Fri Apr 08 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.1.0-2
 - bump golang BR to 1.17.7
 - Related: #2061390
 
-* Mon Mar 07 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.1.0-1
+* Tue Jan 25 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.1.0-1
 - update to https://github.com/containers/conmon/releases/tag/v2.1.0
+- Related: #2001445
+
+* Wed Jan 12 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.0.32-1
+- update to https://github.com/containers/conmon/releases/tag/v2.0.32
+- Related: #2001445
+
+* Wed Dec 08 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.31-1
+- update to https://github.com/containers/conmon/releases/tag/v2.0.31
 - Related: #2001445
 
 * Thu Sep 23 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.0.30-1
